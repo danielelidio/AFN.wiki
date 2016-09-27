@@ -1,1 +1,1 @@
-Welcome to the AFN wiki!
+![](https://travis-ci.org/danielelidio/AFN.svg?branch=master)
